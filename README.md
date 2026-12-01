@@ -6,7 +6,7 @@ Pim is a private moderation and administration bot operated by beejaay140ping fo
 
 ## What Pim processes
 
-- **Message index:** message ID, channel ID, and author user ID only. Pim never stores message text in this index.
+- **Message index:** message ID, channel ID, and author user ID only. Pim never stores message text messages in this index.
 - **Moderation case records:** information parsed from the server’s moderation-log channel: case number, action, target user ID, moderator name, reason (limited to 200 characters), and relevant timestamps.
 - **Member-list exports:** exports requested by moderators are created in memory, sent only to the requesting moderator, and not stored.
 
