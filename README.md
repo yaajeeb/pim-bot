@@ -12,7 +12,7 @@ Pim is a private moderation and administration bot operated by beejaay140ping fo
 
 ## Why this data is used
 
-The data helps server administrators moderate, review member history, and masspurge a user’s messages. It is used for nothing else.
+The data helps server administrators moderate, review member history, and masspurge a user’s messages upon request. It is used for nothing else.
 
 ## Sharing
 
